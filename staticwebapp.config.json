@@ -10,23 +10,23 @@
     },
     {
       "route": "/yearbookphotos",
-      "redirect": "https://ptoschool.sharepoint.com/:f:/s/EASPTO/IgAfM9OIMVEcSrTs1ijsNVl0AQktoA3fZv8WR0voczLg-ZY?e=q9rE07",
+      "redirect": "https://ptoschool.sharepoint.com/:f:/r/sites/EASPTO/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FEASPTO%2FShared%20Documents%2FYearbook&p=true&share=cgofM9OIMVEcSrTs1ijsNVl0EgUBXb61iQiUILSLDuu7eHddsg",
       "statusCode": 302
     },
     {
       "route": "/babyphotos",
-      "redirect": "https://ptoschool.sharepoint.com/:f:/s/EASPTO/IgDIm6If34GUT7je6Q29jyErARGoF3OxQYMEvJi0dskeubE?e=hLexKT",
+      "redirect": "https://ptoschool.sharepoint.com/:f:/r/sites/EASPTO/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FEASPTO%2FShared%20Documents%2FYearbook%2F8th%20Grade%20%2D%20Baby%20Photos&p=true&share=cgrIm6If34GUT7je6Q29jyErEgUBNJPPBzg19qsWb4rOIDdexw",
       "statusCode": 302
     },
     {
       "route": "/yearbook/upload",
-      "redirect": "https://ptoschool.sharepoint.com/:f:/s/EASPTO/IgAfM9OIMVEcSrTs1ijsNVl0AQktoA3fZv8WR0voczLg-ZY?e=wr90Ad",
+      "redirect": "https://ptoschool.sharepoint.com/:f:/r/sites/EASPTO/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FEASPTO%2FShared%20Documents%2FYearbook&p=true&share=cgofM9OIMVEcSrTs1ijsNVl0EgUBXb61iQiUILSLDuu7eHddsg",
       "statusCode": 302
     },
     {
       "route": "/yearbook/camphamilton",
-      "redirect": "https://ptoschool.sharepoint.com/:f:/s/EASPTO/IgDmTCBhmD5DR4gSpgXWp6ipAUo2NXlSxefGAZWwVnGZRGk?e=Zhvl5B",
-      "statusCode": 301
+      "redirect": "https://ptoschool.sharepoint.com/:f:/r/sites/EASPTO/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FEASPTO%2FShared%20Documents%2FYearbook%2FExcursions%20%2D%20Camp%20Hamilton&p=true&share=cgrmTCBhmD5DR4gSpgXWp6ipEgUBCfPi6LyXMquQ5FFpC7isBg",
+      "statusCode": 302
     }
   ]
 }
