@@ -100,6 +100,10 @@ Shared pieces (Copilot handles these, you rarely touch them):
 
 ## Common quick tasks
 
+**Share the donation page:**
+- Use [easpto.org/donate](https://easpto.org/donate). This shortcut redirects visitors to the existing payments page.
+- To change its destination later, update the `/donate` route in `staticwebapp.config.json`, then commit and push.
+
 **Change the yearbook photo password:**
 1. Open `js/yearbook-access-config.js`.
 2. Replace only the text between the quote marks after `password:`. Keep the quote marks and comma.

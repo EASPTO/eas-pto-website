@@ -1,6 +1,11 @@
 {
   "routes": [
     {
+      "route": "/donate",
+      "redirect": "/payments.html",
+      "statusCode": 302
+    },
+    {
       "route": "/yearbook",
       "rewrite": "/yearbook.html"
     },
